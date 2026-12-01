@@ -46,6 +46,7 @@ export interface Arc {
 export const ARCS: Arc[] = [
   { id: 1, name: "Superposition Basics" },
   { id: 2, name: "Quantum Computing" },
+  { id: 2, name: "Quantum Computing" },
 ];
 
 export const arcName = (id: number | null): string | null => {
